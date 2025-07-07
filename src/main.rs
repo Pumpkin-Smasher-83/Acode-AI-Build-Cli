@@ -28,9 +28,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let _cli = Cli::parse();
 
     println!();
-    println!("{}",style("╔══════════════════════════════════════════════════════════════╗").cyan());
-    println!("{}",style("║                    ACODE PLUGIN CREATOR                      ║").cyan());
-    println!("{}",style("╚══════════════════════════════════════════════════════════════╝").cyan());
+    println!("{}",style("╔════════════════════════════╗").cyan());
+    println!("{}",style("║    ACODE PLUGIN CREATOR    ║").cyan());
+    println!("{}",style("╚════════════════════════════╝").cyan());
     println!();
 
     println!(
@@ -316,9 +316,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     fs::write(&plugin_json_path, new_json)?;
 
     println!();
-    println!("{}",style("╔══════════════════════════════════════════════════════════════╗").bright().green());
-    println!("{}",style("║                    SUCCESS! 🎉                               ║").bright().green());
-    println!("{}",style("╚══════════════════════════════════════════════════════════════╝").bright().green());
+    println!("{}",style("╔═══════════════════╗").bright().green());
+    println!("{}",style("║    SUCCESS! 🎉    ║").bright().green());
+    println!("{}",style("╚═══════════════════╝").bright().green());
     println!();
 
     println!(
@@ -329,16 +329,16 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             .green()
     );
     println!("{}",style("Next steps:").bold());
-    println!("   1. {} Navigate to your plugin directory",style("cd").bright().cyan());
-    println!("      {}", style(&format!("cd {}", output_dir)).dim());
-    println!("   2. {} Install dependencies",style("npm").bright().cyan());
-    println!("      {}", style("npm install").dim());
-    println!("   3. Start developing your plugin!");
+    println!("  1. {} Navigate to your plugin directory",style("cd").bright().cyan());
+    println!("     {}", style(&format!("cd {}", output_dir)).dim());
+    println!("  2. {} Install dependencies",style("npm").bright().cyan());
+    println!("     {}", style("npm install").dim());
+    println!("  3. Start developing your plugin!");
     println!();
 
     println!("{}",style("Useful resources:").bold());
-    println!("   • Acode Plugin Documentation: https://docs.acode.app/docs/getting-started/intro");
-    println!("   • Plugin Marketplace: https://acode.app/plugins");
+    println!("  • Acode Plugin Documentation: https://docs.acode.app/docs/getting-started/intro");
+    println!("  • Plugin Marketplace: https://acode.app/plugins");
     println!();
     println!("{}", style("Happy coding!").bold().bright().magenta());
     println!();

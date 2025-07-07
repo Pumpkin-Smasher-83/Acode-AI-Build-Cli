@@ -1,6 +1,6 @@
 [package]
 name = "acode-plugin-cli"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 authors = ["Vivek <itsvks19@proton.me>"]
 description = "A simple CLI tool to create Acode plugins easily"
